@@ -1,0 +1,61 @@
+﻿question_id,concept_id,language,question,reference_answer_en,supporting_document,handbook_page,pdf_page,relevant_chunk_ids,translation_review_status
+Q01-EN,Q01,en,In which academic year were students first admitted to the Faculty of Science at Peradeniya?,1961–1962 academic year.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Source verified
+Q01-SI,Q01,si,පේරාදෙණිය විද්‍යා පීඨයට පළමු වරට සිසුන් ඇතුළත් කරගත්තේ කුමන අධ්‍යයන වර්ෂයේදීද?,1961–1962 academic year.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Needs bilingual review
+Q01-TA,Q01,ta,பேராதனை அறிவியல் பீடத்திற்கு முதன்முதலில் மாணவர்கள் எந்த கல்வியாண்டில் சேர்க்கப்பட்டனர்?,1961–1962 academic year.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Needs bilingual review
+Q02-EN,Q02,en,How many academic departments are in the Faculty of Science?,Nine academic departments.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Source verified
+Q02-SI,Q02,si,විද්‍යා පීඨයේ අධ්‍යයන දෙපාර්තමේන්තු කීයක් තිබේද?,Nine academic departments.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Needs bilingual review
+Q02-TA,Q02,ta,அறிவியல் பீடத்தில் எத்தனை கல்வித் துறைகள் உள்ளன?,Nine academic departments.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Needs bilingual review
+Q03-EN,Q03,en,Approximately how many students are admitted annually to the Faculty of Science?,About 600 students annually.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Source verified
+Q03-SI,Q03,si,විද්‍යා පීඨයට වාර්ෂිකව ආසන්න වශයෙන් සිසුන් කී දෙනෙකු ඇතුළත් කරගන්නේද?,About 600 students annually.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Needs bilingual review
+Q03-TA,Q03,ta,அறிவியல் பீடத்திற்கு ஆண்டுதோறும் சுமார் எத்தனை மாணவர்கள் சேர்க்கப்படுகின்றனர்?,About 600 students annually.,Student-Handbook-2024-2025_v1.0.pdf,5,12,,Needs bilingual review
+Q04-EN,Q04,en,What is the medium of instruction for Faculty of Science courses?,English.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Source verified
+Q04-SI,Q04,si,විද්‍යා පීඨයේ පාඨමාලාවල ඉගැන්වීම් මාධ්‍යය කුමක්ද?,English.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q04-TA,Q04,ta,அறிவியல் பீடப் பாடநெறிகளின் கற்பித்தல் மொழி என்ன?,English.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q05-EN,Q05,en,How many weeks are there in one semester?,15 weeks.,Student-Handbook-2024-2025_v1.0.pdf,15,22,,Source verified
+Q05-SI,Q05,si,එක් සමාසිකයක සති කීයක් තිබේද?,15 weeks.,Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q05-TA,Q05,ta,ஒரு பருவத்தில் எத்தனை வாரங்கள் உள்ளன?,15 weeks.,Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q06-EN,Q06,en,What are the four undergraduate course levels?,"1000, 2000, 3000 and 4000 levels.",Student-Handbook-2024-2025_v1.0.pdf,15,22,,Source verified
+Q06-SI,Q06,si,උපාධි අපේක්ෂක පාඨමාලා මට්ටම් හතර මොනවාද?,"1000, 2000, 3000 and 4000 levels.",Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q06-TA,Q06,ta,இளநிலைப் பாடங்களின் நான்கு நிலைகள் யாவை?,"1000, 2000, 3000 and 4000 levels.",Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q07-EN,Q07,en,How many lecture or tutorial hours does one credit usually represent?,Usually 15 hours of lectures or tutorials.,Student-Handbook-2024-2025_v1.0.pdf,15,22,,Source verified
+Q07-SI,Q07,si,එක් ණය ඒකකයකට සාමාන්‍යයෙන් දේශන හෝ උපදේශන පැය කීයක් අදාළ වේද?,Usually 15 hours of lectures or tutorials.,Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q07-TA,Q07,ta,ஒரு கிரெடிட்டிற்கு பொதுவாக எத்தனை விரிவுரை அல்லது பயிற்சி மணி நேரங்கள் உள்ளன?,Usually 15 hours of lectures or tutorials.,Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q08-EN,Q08,en,What is the minimum grade normally required for a prerequisite course?,"At least grade D, unless the department waives the requirement.",Student-Handbook-2024-2025_v1.0.pdf,15,22,,Source verified
+Q08-SI,Q08,si,පූර්ව අවශ්‍යතා පාඨමාලාවක් සඳහා සාමාන්‍යයෙන් අවම වශයෙන් ලබාගත යුතු ශ්‍රේණිය කුමක්ද?,"At least grade D, unless the department waives the requirement.",Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q08-TA,Q08,ta,முன்நிபந்தனைப் பாடத்திற்கு பொதுவாகத் தேவையான குறைந்தபட்ச தரம் என்ன?,"At least grade D, unless the department waives the requirement.",Student-Handbook-2024-2025_v1.0.pdf,15,22,,Needs bilingual review
+Q09-EN,Q09,en,What course code is used for English for Academic Purposes?,ENG1002.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Source verified
+Q09-SI,Q09,si,English for Academic Purposes පාඨමාලාවේ කේතය කුමක්ද?,ENG1002.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q09-TA,Q09,ta,English for Academic Purposes பாடத்தின் குறியீடு என்ன?,ENG1002.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q10-EN,Q10,en,What course code is used for Computer Applications?,CSC1002.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Source verified
+Q10-SI,Q10,si,Computer Applications පාඨමාලාවේ කේතය කුමක්ද?,CSC1002.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q10-TA,Q10,ta,Computer Applications பாடத்தின் குறியீடு என்ன?,CSC1002.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q11-EN,Q11,en,How many credits does the Computer Applications foundation course carry?,Two credits.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Source verified
+Q11-SI,Q11,si,Computer Applications පදනම් පාඨමාලාවට ණය ඒකක කීයක් හිමිද?,Two credits.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q11-TA,Q11,ta,Computer Applications அடிப்படைப் பாடத்திற்கு எத்தனை கிரெடிட்டுகள் உள்ளன?,Two credits.,Student-Handbook-2024-2025_v1.0.pdf,16,23,,Needs bilingual review
+Q12-EN,Q12,en,How long is the B.Sc. study programme?,Three academic years.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Source verified
+Q12-SI,Q12,si,B.Sc. උපාධි වැඩසටහනේ කාලසීමාව කොපමණද?,Three academic years.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Needs bilingual review
+Q12-TA,Q12,ta,B.Sc. பட்டப்படிப்பின் கால அளவு என்ன?,Three academic years.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Needs bilingual review
+Q13-EN,Q13,en,How long is the B.Sc. Honours study programme?,Four academic years.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Source verified
+Q13-SI,Q13,si,B.Sc. ගෞරව උපාධි වැඩසටහනේ කාලසීමාව කොපමණද?,Four academic years.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Needs bilingual review
+Q13-TA,Q13,ta,B.Sc. சிறப்புப் பட்டப்படிப்பின் கால அளவு என்ன?,Four academic years.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Needs bilingual review
+Q14-EN,Q14,en,How many compulsory Non-GPA courses are offered?,Six compulsory Non-GPA courses.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Source verified
+Q14-SI,Q14,si,අනිවාර්ය Non-GPA පාඨමාලා කීයක් පිරිනමනු ලබන්නේද?,Six compulsory Non-GPA courses.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Needs bilingual review
+Q14-TA,Q14,ta,கட்டாய Non-GPA பாடங்கள் எத்தனை வழங்கப்படுகின்றன?,Six compulsory Non-GPA courses.,Student-Handbook-2024-2025_v1.0.pdf,18,25,,Needs bilingual review
+Q15-EN,Q15,en,What is the minimum number of credits to register for in an academic year?,"27 credits, excluding repeated course units.",Student-Handbook-2024-2025_v1.0.pdf,19,26,,Source verified
+Q15-SI,Q15,si,අධ්‍යයන වර්ෂයක ලියාපදිංචි විය යුතු අවම ණය ඒකක ගණන කීයද?,"27 credits, excluding repeated course units.",Student-Handbook-2024-2025_v1.0.pdf,19,26,,Needs bilingual review
+Q15-TA,Q15,ta,ஒரு கல்வியாண்டில் பதிவு செய்ய வேண்டிய குறைந்தபட்ச கிரெடிட்டுகள் எத்தனை?,"27 credits, excluding repeated course units.",Student-Handbook-2024-2025_v1.0.pdf,19,26,,Needs bilingual review
+Q16-EN,Q16,en,What is the maximum number of credits to register for in an academic year?,"33 credits, excluding repeated course units.",Student-Handbook-2024-2025_v1.0.pdf,19,26,,Source verified
+Q16-SI,Q16,si,අධ්‍යයන වර්ෂයක ලියාපදිංචි විය හැකි උපරිම ණය ඒකක ගණන කීයද?,"33 credits, excluding repeated course units.",Student-Handbook-2024-2025_v1.0.pdf,19,26,,Needs bilingual review
+Q16-TA,Q16,ta,ஒரு கல்வியாண்டில் பதிவு செய்யக்கூடிய அதிகபட்ச கிரெடிட்டுகள் எத்தனை?,"33 credits, excluding repeated course units.",Student-Handbook-2024-2025_v1.0.pdf,19,26,,Needs bilingual review
+Q17-EN,Q17,en,What is the minimum credit value of an Honours research project?,At least 6 credits.,Student-Handbook-2024-2025_v1.0.pdf,19,26,,Source verified
+Q17-SI,Q17,si,ගෞරව උපාධි පර්යේෂණ ව්‍යාපෘතියකට හිමි අවම ණය ඒකක ගණන කීයද?,At least 6 credits.,Student-Handbook-2024-2025_v1.0.pdf,19,26,,Needs bilingual review
+Q17-TA,Q17,ta,சிறப்புப் பட்ட ஆய்வுத் திட்டத்திற்கான குறைந்தபட்ச கிரெடிட்டுகள் எத்தனை?,At least 6 credits.,Student-Handbook-2024-2025_v1.0.pdf,19,26,,Needs bilingual review
+Q18-EN,Q18,en,What is the required attendance percentage for course components?,"80% attendance, subject to approved exceptions.",Student-Handbook-2024-2025_v1.0.pdf,21,28,,Source verified
+Q18-SI,Q18,si,පාඨමාලා සංරචක සඳහා අවශ්‍ය පැමිණීමේ ප්‍රතිශතය කීයද?,"80% attendance, subject to approved exceptions.",Student-Handbook-2024-2025_v1.0.pdf,21,28,,Needs bilingual review
+Q18-TA,Q18,ta,பாடத்தின் அனைத்து கூறுகளுக்கும் தேவையான வருகை சதவீதம் என்ன?,"80% attendance, subject to approved exceptions.",Student-Handbook-2024-2025_v1.0.pdf,21,28,,Needs bilingual review
+Q19-EN,Q19,en,What is the minimum 1000-level GPA needed to proceed to 2000 level?,1.70 GPA at 1000 level.,Student-Handbook-2024-2025_v1.0.pdf,21,28,,Source verified
+Q19-SI,Q19,si,2000 මට්ටමට යාමට 1000 මට්ටමේ අවම GPA අගය කීයද?,1.70 GPA at 1000 level.,Student-Handbook-2024-2025_v1.0.pdf,21,28,,Needs bilingual review
+Q19-TA,Q19,ta,2000 நிலைக்குச் செல்ல 1000 நிலையில் தேவைப்படும் குறைந்தபட்ச GPA என்ன?,1.70 GPA at 1000 level.,Student-Handbook-2024-2025_v1.0.pdf,21,28,,Needs bilingual review
+Q20-EN,Q20,en,What is the minimum GPA required to pass the B.Sc. degree?,"At least 2.00 GPA, alongside other degree requirements.",Student-Handbook-2024-2025_v1.0.pdf,23,30,,Source verified
+Q20-SI,Q20,si,B.Sc. උපාධිය සමත් වීමට අවශ්‍ය අවම GPA අගය කීයද?,"At least 2.00 GPA, alongside other degree requirements.",Student-Handbook-2024-2025_v1.0.pdf,23,30,,Needs bilingual review
+Q20-TA,Q20,ta,B.Sc. பட்டத்தில் தேர்ச்சி பெறத் தேவையான குறைந்தபட்ச GPA என்ன?,"At least 2.00 GPA, alongside other degree requirements.",Student-Handbook-2024-2025_v1.0.pdf,23,30,,Needs bilingual review

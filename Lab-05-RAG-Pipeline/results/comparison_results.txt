@@ -1,0 +1,159 @@
+Question: What subjects are in the CS degree?
+
+======================================================================
+Method 1 - Reranking
+======================================================================
+
+Answer:
+According to the retrieved evidence, the subjects in the Computer Science (CS) degree are:
+
+* 1000 level:
+	+ CSC1013: Introduction to Computer Science and Programming
+	+ CSC1023: Object-oriented Programming
+	+ CSC1041: Programming Laboratory I
+	+ CSC1051: Programming Laboratory II
+* 2000 level:
+	+ CSC2012: Data Structures
+
+Additionally, the following subjects are mentioned as part of the Computer Science stream in the Faculty of Science:
+
+* CSC2053: 
+* CSC2112: 
+* CSC3173: 
+* CSC4132: Information and Network Security
+* CSC4142: Software Project Management
+* CSC4162: Special Topics in Computer Science
+* CSC4173: Machine Learning
+* CSC4182: Natural Language Processing
+
+Note that the exact subjects and course titles may vary depending on the specific program or specialization within the Computer Science degree.
+
+Sources:
+[Source 1] Student-Handbook-2024-2025_v1.0.pdf - Page 61
+[Source 2] Student-Handbook-2024-2025_v1.0.pdf - Page 24
+[Source 3] Student-Handbook-2024-2025_v1.0.pdf - Page 12
+[Source 4] Student-Handbook-2024-2025_v1.0.pdf - Page 59
+[Source 5] Student-Handbook-2024-2025_v1.0.pdf - Page 24
+
+Response Time: 93.63 seconds
+
+======================================================================
+Method 2 - Reranking + Query Expansion
+======================================================================
+
+Answer:
+According to the retrieved evidence, the subjects in the Computer Science (CS) degree are as follows:
+
+- At the 1000 level:
+  - Computer Science
+  - Geology
+  - Biology
+  - Mathematics
+  - Physics
+  - Chemistry
+
+- At the 2000 level:
+  - Computer Science
+  - Statistics
+  - Geology
+  - Zoology
+  - Botany
+  - Molecular Biology & Biotechnology
+  - Physics
+
+- At the 3000 level:
+  - Computer Science
+  - Statistics
+  - Geology
+  - Zoology
+  - Botany
+  - Molecular Biology & Biotechnology
+  - Physics
+
+- At the 4000 level:
+  - Computer Science
+  - Statistics
+  - Geology
+  - Zoology
+  - Botany
+  - Molecular Biology & Biotechnology
+  - Physics
+
+- Specialized courses:
+  - Machine Learning (CSC4173)
+  - Natural Language Processing (CSC4182)
+  - Project in Computer Science II – Research Project (CSC4996)
+
+Note that the specific subjects and their prerequisites may vary across different levels of the degree.
+
+Sources:
+[Source 1] Student-Handbook-2024-2025_v1.0.pdf - Page 61
+[Source 2] Student-Handbook-2024-2025_v1.0.pdf - Page 24
+[Source 3] Student-Handbook-2024-2025_v1.0.pdf - Page 12
+[Source 4] Student-Handbook-2024-2025_v1.0.pdf - Page 59
+[Source 5] Student-Handbook-2024-2025_v1.0.pdf - Page 59
+
+Response Time: 42.72 seconds
+
+======================================================================
+Method 3 - Reranking + Query Expansion + Multi-Hop
+======================================================================
+
+Answer:
+According to the retrieved evidence, the subjects in the Computer Science (CS) degree are as follows:
+
+- At the 1000 level:
+  - CSC1013 Introduction to Computer Science and Programming
+  - CSC1023 Object-oriented Programming
+  - CSC1041 Programming Laboratory I
+  - CSC1051 Programming Laboratory II
+
+- At the 2000 level:
+  - CSC2012 Data Structures
+  - CSC2021 Programming using Data Structures
+  - CSC2032 Database Management Systems
+  - CSC2041 Programming using Database Management Systems
+  - CSC2052 Computer Architecture
+  - CSC2102 Web Programming I
+  - CSC2112 Introduction to Computer Networks
+  - CSC2312 Computing for Science I
+  - CSC2321 Computing for Science Programming Laboratory I
+
+Note that the list of subjects may not be exhaustive, as the retrieved evidence only provides a partial view of the CS degree.
+
+Sources:
+[Source 1] Student-Handbook-2024-2025_v1.0.pdf - Page 61
+[Source 2] Student-Handbook-2024-2025_v1.0.pdf - Page 24
+[Source 3] Student-Handbook-2024-2025_v1.0.pdf - Page 12
+[Source 4] Student-Handbook-2024-2025_v1.0.pdf - Page 59
+[Source 5] Student-Handbook-2024-2025_v1.0.pdf - Page 59
+
+Response Time: 52.72 seconds
+
+======================================================================
+Method 4 - All Four Techniques
+======================================================================
+
+Answer:
+Based on the retrieved evidence, the subjects available for the CS degree can be inferred as follows:
+
+The major subjects offered are: Computer Science.
+
+Additionally, the minor subjects available are: Basic Computing, Basic Electronics, Science.
+
+It is also mentioned that course units in the following subjects will be available for the B.Sc./Honours/Applied degree: Computer Science.
+
+However, the specific subjects available for the CS degree are not explicitly stated in the retrieved evidence. The document only mentions the major and minor subjects available for the B.Sc./Honours/Applied degree.
+
+Therefore, it can be concluded that the CS degree is a major subject in the Applied Mathematics, Botany, Chemistry, Computer Science, and other minor subjects are not explicitly stated to be part of the CS degree.
+
+[Source 1], [Source 2], [Source 3], and [Source 4] do not provide sufficient information to determine the specific subjects available for the CS degree.
+
+Sources:
+[Source 1] Student-Handbook-2024-2025_v1.0.pdf - Page 61
+[Source 2] Student-Handbook-2024-2025_v1.0.pdf - Page 24
+[Source 3] Student-Handbook-2024-2025_v1.0.pdf - Page 12
+[Source 4] Student-Handbook-2024-2025_v1.0.pdf - Page 59
+[Source 5] Student-Handbook-2024-2025_v1.0.pdf - Page 59
+
+Response Time: 35.10 seconds

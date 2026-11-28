@@ -1,0 +1,10 @@
+﻿language,method,successful_tests,failed_tests,mean_recall_at_5,mean_mrr,mean_latency_seconds
+en,direct,20,0,0.95,0.8667,1.318
+en,translation,20,0,0.95,0.8667,0.911
+en,combined,20,0,0.95,0.8667,1.002
+si,direct,20,0,0.45,0.2808,1.313
+si,translation,20,0,0.35,0.2125,885.665
+si,combined,20,0,0.35,0.2433,3.574
+ta,direct,20,0,0.7,0.4742,1.407
+ta,translation,20,0,0.65,0.5917,3.801
+ta,combined,20,0,0.7,0.5625,2.882
