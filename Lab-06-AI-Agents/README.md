@@ -26,12 +26,9 @@
 
 - Initialized the local LLM using ChatOllama.
 
-- Created and registered a Calculator Tool.
-
-- Used PyAutoGUI and PyGetWindow to operate Windows Calculator.
+- Created a Calculator Tool.
 
 - Automatically opened the calculator and performed calculations.
-
 
 
 ![Calculator Agent](screenshots/02_calculator_agent.png)
@@ -62,7 +59,7 @@ Extended the AI agent with six tools.
 
 
 
-**Notepad Tool:** Opens Notepad and writes user provided text.
+**Notepad Tool:** Opens Notepad and writes provided text.
 
 
 
@@ -106,34 +103,15 @@ Extended the AI agent with six tools.
 
 - Memory Search Tool retrieves previously stored information.
 
-- Tested persistent memory by restarting the agent.
-
-- Retained the Calculator Tool.
-
-
-
-### SQLite Memory
-
-
-
 ![SQLite Memory](screenshots/09_sqlite_memory.png)
 
-
-
-### Persistent Memory
-
-
+- Tested persistent memory by restarting the agent.
 
 ![Persistent Memory](screenshots/10_persistent_memory.png)
 
-
-
-### Calculator Tool
-
-
+- Retained the Calculator Tool.
 
 ![Memory Calculator](screenshots/11_memory_calculator.png)
-
 
 
 ## 4. Part C - RAG AI Agent
@@ -142,7 +120,7 @@ Extended the AI agent with six tools.
 
 - Integrated the existing RAG pipeline from Lab 5.
 
-- Reused the existing ChromaDB vector database.
+- Reused the existing ChromaDB database.
 
 - Used Qwen3 embeddings for similarity search.
 
@@ -192,6 +170,8 @@ Extended the AI agent with six tools.
 
 - Integrated Google Calendar API.
 
+![Calendar Agent](screenshots/16_calendar_agent_initialization.png)
+
 - Configured Google OAuth 2.0 authentication.
 
 - Added two calendar tools to the existing agent.
@@ -201,15 +181,6 @@ Extended the AI agent with six tools.
 - Implemented today's schedule retrieval.
 
 - Configured the Asia/Colombo timezone.
-
-
-
-### Calendar Agent Initialization
-
-
-
-![Calendar Agent](screenshots/16_calendar_agent_initialization.png)
-
 
 
 ### Create Calendar Event
@@ -265,26 +236,6 @@ Extended the AI agent with six tools.
 - Excluded SQLite databases containing personal information.
 
 - Required user confirmation before creating calendar events.
-
-
-
-
-
-## Learning Outcomes
-
-
-
-- Understood AI agents and tool calling.
-
-- Implemented agents with multiple tools.
-
-- Developed short-term and long-term memory.
-
-- Integrated RAG with an AI agent.
-
-- Connected an AI agent to external APIs.
-
-- Applied user confirmation and credential protection.
 
 
 ## Conclusion
