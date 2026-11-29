@@ -1,0 +1,15 @@
+# Google Calendar credentials
+credentials.json
+google_calendar_token.json
+client_secret*.json
+.env
+
+# SQLite memory database
+agent_memory.sqlite
+agent_memory.sqlite-shm
+agent_memory.sqlite-wal
+
+# Python cache
+__pycache__/
+*.pyc
+
