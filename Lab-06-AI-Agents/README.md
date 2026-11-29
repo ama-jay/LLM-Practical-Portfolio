@@ -212,19 +212,12 @@ Extended the AI agent with six tools.
 
 
 | Part | Number of Tools | Main Functionality |
-
 |---|---:|---|
-
 | Part A - Calculator | 1 | Automated calculations |
-
 | Part A - Multi Tool | 6 | Windows desktop automation |
-
 | Part B | 2 | Calculation and persistent memory |
-
 | Part C | 3 | Calculation, memory and RAG retrieval |
-
 | Part D | 5 | Calculation, memory, RAG and calendar management |
-
 
 
 ## Security and Privacy
