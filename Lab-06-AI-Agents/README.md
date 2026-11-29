@@ -75,7 +75,7 @@ Extended the AI agent with six tools.
 
 
 
-**File Creation Tool:** Creates text files with user provided content without overwriting existing files.
+**File Creation Tool:** Creates text files with user provided content.
 
 
 
